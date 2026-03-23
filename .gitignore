@@ -1,0 +1,15 @@
+node_modules/
+outputs/*
+!outputs/.gitkeep
+dist/
+.env
+*.mp4
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.flac
+*.webm
+*.mov
+*.avi
+*.mkv

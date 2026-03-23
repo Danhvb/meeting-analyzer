@@ -1,0 +1,6 @@
+{
+  "pythonVersion": "3.13",
+  "pythonPlatform": "Darwin",
+  "pythonPath": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+  "exclude": ["**/node_modules"]
+}
